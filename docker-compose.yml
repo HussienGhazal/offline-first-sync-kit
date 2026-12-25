@@ -1,0 +1,16 @@
+services:
+  sync-api:
+    build:
+      context: ./backend
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: "8080"
+      DATA_FILE: "/data/sync_state.json"
+      # Provide a strong JWT_SECRET in real deployments; unset uses an ephemeral CSPRNG secret.
+    volumes:
+      - sync_data:/data
+    restart: unless-stopped
+
+volumes:
+  sync_data:
