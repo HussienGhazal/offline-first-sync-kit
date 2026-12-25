@@ -6,7 +6,7 @@ pubspec.lock
 # Go
 backend/sync-server
 *.test
-data/
+/data/
 
 # General
 .env
