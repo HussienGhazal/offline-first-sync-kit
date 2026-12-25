@@ -1,0 +1,10 @@
+name: sync_core
+description: Deterministic offline-first sync engine (idempotency queue, exponential backoff, conflict surfacing, monotonic delta cursor).
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dev_dependencies:
+  test: ^1.25.0
